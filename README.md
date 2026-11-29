@@ -149,6 +149,6 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 
 ---
 
-**作者**：zou19  
+**作者**：白小安 DeepSeek harness 
 **版本**：v1.0  
 **定位**：本地、轻量、可扩展的 Windows 语音指令控制台
