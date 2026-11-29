@@ -1,0 +1,4 @@
+# 指令	目标（示例文件：复制到 release/自定义指令.tsv 后按需修改）
+打开微信	C:\Program Files\Tencent\WeChat\WeChat.exe
+打开项目文件夹	D:\Projects
+打开 GitHub	https://github.com
